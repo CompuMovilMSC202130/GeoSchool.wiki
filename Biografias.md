@@ -16,3 +16,8 @@ cuento con experiencia en el diseño, ejecución y planeación de pruebas, dise�
 Ing. Germán González Rozo
 
 Ingeniero Electrónico de la Pontificia Universidad Javeriana, Consultor de IT, con más de 20 años de experiencia en diseño y soporte de Sistemas de Telecomunicación, Sistemas de Información y Consultoría en Comercio Electrónico. Entre su experiencia profesional se destaca su labor en IBM de Colombia como Segment Leader de Networking y arquitecto de e-business, Gerente de Cuentas Corporativas de 3-Com International, Gerente de Cuentas de Telecomunicación de D-Link Latinoamérica, Arquitecto de Soluciones Alcatel-Lucent, Solutions Consutant Nokia y profesor de la Facultad de Ingeniería de la Pontificia Universidad Javeriana. Además el Ing. González, es instructor de cursos de Redes de banda ancha fija y móvil, Video IP, Voz IP, LTE, Interconexión de Redes y Portabilidad numérica con ACIEM y la UIT
+
+
+Ing. Ricardo Javier Suárez Olaya
+
+Ingeniero de Sistemas de la universidad Central, con mas de 15 años de experiencia en soporte de infraestructura y soporte a aplicaciones, proyectos de integración digital entre diferentes aplicativos y plataformas especialmente en el sector bancario, cuento con certificación en SCRUM (Master, Product Owner, Devoloper y Fundamentals), amplia experiencia liderando proyectos de tecnología, cumpliendo con estándares de seguridad y calidad. Actualmente laboro en una entidad financiera, desempeñándome como Profesional líder de aplicativos. Como experiencia adicional desarrollo paginas web a la medida en HTML5, javascript, css. 
