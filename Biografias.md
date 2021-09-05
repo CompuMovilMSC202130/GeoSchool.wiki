@@ -13,7 +13,9 @@ herramientas como lo son s400,oracle,unix , Desarrollo en herramientas como rpg 
 cuento con experiencia en el diseño, ejecución y planeación de pruebas, diseño Uml ,administración de recursos
 (personal, presupuesto).
 
-Ing. Germán González Rozo
+# Ing. Germán González Rozo
+![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/FOTO GERMAN (1).png)
+
 
 Ingeniero Electrónico de la Pontificia Universidad Javeriana, Consultor de IT, con más de 20 años de experiencia en diseño y soporte de Sistemas de Telecomunicación, Sistemas de Información y Consultoría en Comercio Electrónico. Entre su experiencia profesional se destaca su labor en IBM de Colombia como Segment Leader de Networking y arquitecto de e-business, Gerente de Cuentas Corporativas de 3-Com International, Gerente de Cuentas de Telecomunicación de D-Link Latinoamérica, Arquitecto de Soluciones Alcatel-Lucent, Solutions Consutant Nokia y profesor de la Facultad de Ingeniería de la Pontificia Universidad Javeriana. Además el Ing. González, es instructor de cursos de Redes de banda ancha fija y móvil, Video IP, Voz IP, LTE, Interconexión de Redes y Portabilidad numérica con ACIEM y la UIT
 
