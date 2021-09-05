@@ -1,6 +1,6 @@
 # Bienvenido a la WiKi de GeoSchool
 
-Somos Radamantis: Germán, Ricardo, John, Andrés Felipe y Andrés Mauricio. Estudiantes de la maestría en ingeniería del internet de las cosas.
+Somos Radamantis: Germán, Ricardo, John, Andrés Felipe y Andrés Mauricio. Estudiantes de la Maestría en ingeniería del internet de las cosas.
 
 Para más información sobre nuestro proyecto:
 
