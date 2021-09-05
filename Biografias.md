@@ -27,3 +27,5 @@ Ingeniero en Automatización de la Universidad de La Salle, con experiencia en i
 # Ing. Andrés Mauricio Gómez
 
 ![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/FotoAndres.jpg)
+
+Ingeniero Electrónico de Universidad Pontificia Bolivariana. Gusto y habilidades en lo referente a las telecomunicaciones. Actualmente estudiante de la maestría en ingeniería del internet de las cosas con énfasis en telecomunicaciones. Interesado en ampliar conocimientos en protocolos de comunicación para IoT como LoRa, Sigfox, ZigBee, etc. Freelancer con experiencia en generación de documentos profesionales en LaTeX.
