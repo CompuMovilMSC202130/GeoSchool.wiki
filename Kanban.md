@@ -1,1 +1,1 @@
-Kanban
+https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/Asignacion_canvas_.pdf
