@@ -1,4 +1,4 @@
-# Ing Andres Felipe Tamayo Vargas
+# Ing. Andres Felipe Tamayo Vargas
 
 ![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/AFTV.png)
 
