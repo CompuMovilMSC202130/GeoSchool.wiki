@@ -26,6 +26,7 @@ Ing. Ricardo Javier Suárez Olaya
 Ingeniero de Sistemas de la universidad Central, con mas de 15 años de experiencia en soporte de infraestructura y soporte a aplicaciones, proyectos de integración digital entre diferentes aplicativos y plataformas especialmente en el sector bancario, cuento con certificación en SCRUM (Master, Product Owner, Devoloper y Fundamentals), amplia experiencia liderando proyectos de tecnología, cumpliendo con estándares de seguridad y calidad. Actualmente laboro en una entidad financiera, desempeñándome como Profesional líder de aplicativos. Como experiencia adicional desarrollo paginas web a la medida en HTML5, javascript, css. 
 # 
 Ing. John Henry Rodriguez Duran
+
 ![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/fotojohn1.jpg)
 
 
