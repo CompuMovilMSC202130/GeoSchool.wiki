@@ -1,6 +1,6 @@
 Andres Felipe Tamayo Vargas
 
-![foto1](https://github.com/CompuMovilMSC202130/GeoSchool.wiki/AFTV.png)
+![foto1](https://github.com/CompuMovilMSC202130/GeoSchool.git/AFTV.png)
 
 Ingeniero de sistemas con experiencia de 10 años en el sector financiero en gestión de proyectos adaptable, con
 experiencia en realizar análisis complejos de problemas, diseño y desarrollo oportuno de soluciones cumpliendo con las
