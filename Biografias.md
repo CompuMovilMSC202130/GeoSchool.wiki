@@ -30,3 +30,6 @@ Ing. John Henry Rodriguez Duran
 
 
 Ingeniero en Automatización de la Universidad de La Salle, con experiencia en implementación y dirección de proyectos basados en Automatización y Control e integración de tecnologías para múltiples sectores industriales. Interesado en aplicar y ampliar conocimientos en diseño de soluciones basados en el paradigma del internet de las cosas, mediante leguajes de código abierto y la administración de datos. Actualmente me desempeño como líder de Automatización en una compañía del sector hidrocarburos implementado tecnologías relacionadas con la industria 4.0 
+
+![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/FotoAndres.jpg)
+
