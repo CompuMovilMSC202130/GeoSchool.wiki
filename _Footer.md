@@ -2,7 +2,7 @@
 
 Somos Radamantis: Germán, Ricardo, John, Andrés Felipe y Andrés Mauricio. Estudiantes de la maestría en ingeniería del internet de las cosas.
 
-Para más información sobre nuestro proyecto
+Para más información sobre nuestro proyecto:
 
 * [Biografía](https://github.com/CompuMovilMSC202130/GeoSchool/wiki/Biografias)
 * [Diagrama de clases](https://github.com/CompuMovilMSC202130/GeoSchool/wiki/Digrama-de-clases)
