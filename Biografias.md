@@ -19,7 +19,7 @@ cuento con experiencia en el diseño, ejecución y planeación de pruebas, dise�
 
 Ingeniero Electrónico de la Pontificia Universidad Javeriana, Consultor de IT, con más de 20 años de experiencia en diseño y soporte de Sistemas de Telecomunicación, Sistemas de Información y Consultoría en Comercio Electrónico. Entre su experiencia profesional se destaca su labor en IBM de Colombia como Segment Leader de Networking y arquitecto de e-business, Gerente de Cuentas Corporativas de 3-Com International, Gerente de Cuentas de Telecomunicación de D-Link Latinoamérica, Arquitecto de Soluciones Alcatel-Lucent, Solutions Consutant Nokia y profesor de la Facultad de Ingeniería de la Pontificia Universidad Javeriana. Además el Ing. González, es instructor de cursos de Redes de banda ancha fija y móvil, Video IP, Voz IP, LTE, Interconexión de Redes y Portabilidad numérica con ACIEM y la UIT
 
-#Ing. Ricardo Javier Suárez Olaya
+# Ing. Ricardo Javier Suárez Olaya
 
 ![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/foto_RSuarez.png)
 
@@ -32,6 +32,6 @@ Ingeniero de Sistemas de la universidad Central, con mas de 15 años de experien
 
 Ingeniero en Automatización de la Universidad de La Salle, con experiencia en implementación y dirección de proyectos basados en Automatización y Control e integración de tecnologías para múltiples sectores industriales. Interesado en aplicar y ampliar conocimientos en diseño de soluciones basados en el paradigma del internet de las cosas, mediante leguajes de código abierto y la administración de datos. Actualmente me desempeño como líder de Automatización en una compañía del sector hidrocarburos implementado tecnologías relacionadas con la industria 4.0 
 
-#Ing. Andrés Mauricio Gómez
+# Ing. Andrés Mauricio Gómez
 
 ![](https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/FotoAndres.jpg)
