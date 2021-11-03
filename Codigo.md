@@ -1,4 +1,7 @@
 # Código fuente
+Entrega 1
 https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/GeoSchool_CodigoFuente.zip
 
-entrega 2 @GeoSchool_CodigoFuente.part1.rar @GeoSchool_CodigoFuente.part1.rar
+Entrega 
+https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/GeoSchool_CodigoFuente.part1.rar
+https://github.com/CompuMovilMSC202130/GeoSchool/blob/main/GeoSchool_CodigoFuente.part2.rar
